@@ -9,6 +9,8 @@
 
 <p align="center"><img src="assets/header.webp" width="846" alt="Mohammad Habibur Rahaman, Full-Stack Developer, SaaS and AI, Technology Entrepreneur, Ras Al Khaimah, UAE"></p>
 
+<h3 align="center">I build SaaS, AI automation and business web platforms for SMEs.</h3>
+
 ---
 
 <h3 align="center">Try my free AI-GCLM Readiness Assessment</h3>
@@ -78,12 +80,6 @@ def what_drives_me():
     return ("Technology that solves real business problems, "
             "stated honestly: what works today, and what is still being built.")
 ```
-
-## 📈 Coding Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MH-Rahaman-Dev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-</p>
 
 ## 📞 Connect With Me
 
