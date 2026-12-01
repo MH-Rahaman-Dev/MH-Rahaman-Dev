@@ -48,9 +48,46 @@ class MohammadRahaman:
 
 ## 🛠️ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,python,fastapi,postgres,supabase,prisma,sqlite,docker,git,githubactions,vercel,wordpress&perline=9" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Python, FastAPI, PostgreSQL, Supabase, Prisma, SQLite, Docker, Git, GitHub Actions, Vercel, WordPress">
-</p>
+<details open>
+<summary><b>Languages</b></summary>
+<p><img src="https://skillicons.dev/icons?i=ts,js,python,html,css,bash&perline=6" alt="TypeScript, JavaScript, Python, HTML, CSS, Bash"></p>
+</details>
+
+<details open>
+<summary><b>Frontend</b></summary>
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,wordpress&perline=6" alt="React, Next.js, Tailwind CSS, WordPress"></p>
+</details>
+
+<details open>
+<summary><b>Backend & APIs</b></summary>
+<p><img src="https://skillicons.dev/icons?i=nodejs,fastapi,prisma&perline=6" alt="Node.js, FastAPI, Prisma"></p>
+</details>
+
+<details open>
+<summary><b>Databases & Platform</b></summary>
+<p><img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite&perline=6" alt="PostgreSQL, Supabase, SQLite"></p>
+</details>
+
+<details open>
+<summary><b>DevOps & Tooling</b></summary>
+<p><img src="https://skillicons.dev/icons?i=docker,git,githubactions,vercel&perline=6" alt="Docker, Git, GitHub Actions, Vercel"></p>
+</details>
+
+## 🧭 What I Do
+
+| Focus | What you get |
+|---|---|
+| **SaaS platforms** | Multi-tenant products with authentication, role-based access, billing and admin tooling |
+| **AI integration** | AI assistants, agents and automation wired into real business workflows |
+| **Business automation** | CRM, booking, invoicing and reporting flows for SMEs |
+| **Construction & infrastructure advisory** | PMP, Lean Six Sigma and research-backed leadership frameworks (GCLM, CMEC) |
+
+## 🚧 Currently Building
+
+- **BusinessPilotOS**: multi-tenant CRM and role-based access foundation
+- **Finloraq**: double-entry ledger, reports and a UAE VAT starter pack
+- **Softqora**: marketplace and developer tools
+- **AgentShield OS** and **TRUST OS**: AI-agent governance and business verification, early versions
 
 ## 🎯 Top 10 Projects
 
